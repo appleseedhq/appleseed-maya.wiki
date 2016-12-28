@@ -1,1 +1,8 @@
-Welcome to the appleseed-maya2 wiki!
+### Building and Installing appleseed-maya
+
+### Extending appleseed-maya
+
+## Custom OSL shaders
+
+### Developing appleseed-maya
+
