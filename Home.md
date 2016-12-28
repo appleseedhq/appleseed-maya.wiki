@@ -2,7 +2,7 @@
 
 ### Extending appleseed-maya
 
-## Custom OSL shaders
+* [[Custom OSL shaders]]
 
 ### Developing appleseed-maya
 
