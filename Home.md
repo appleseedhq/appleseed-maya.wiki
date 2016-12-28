@@ -1,4 +1,4 @@
-### Building and Installing appleseed-maya
+### Building and installing appleseed-maya
 
 ### Extending appleseed-maya
 
